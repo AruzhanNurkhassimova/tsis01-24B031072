@@ -78,7 +78,7 @@ Give the complete contents of all 4 files (index.html, css/style.css, js/i18n.js
 
 Below are the four files. They use only the facts you listed. In `index.html` every translatable element has a `data-i18n` key, and the English text is written into the HTML as a fallback.
 
-**`../src/index.html`**
+**`src/index.html`**
 
 ```html
 <!DOCTYPE html>
@@ -309,7 +309,7 @@ Below are the four files. They use only the facts you listed. In `index.html` ev
 </html>
 ```
 
-**`../src/css/style.css`**
+**`src/css/style.css`**
 
 ```css
 /* ==========================================================================
@@ -894,7 +894,7 @@ a {
 }
 ```
 
-**`../src/js/i18n.js`**
+**`src/js/i18n.js`**
 
 ```js
 /**
@@ -1142,7 +1142,7 @@ const I18N = {
 };
 ```
 
-**`../src/js/main.js`**
+**`src/js/main.js`**
 
 ```js
 /**
@@ -1310,13 +1310,13 @@ const I18N = {
 - Turn on reduced motion in your OS settings and make sure the cursor, glow and avatar animations stop.
 - Run Lighthouse or axe to check contrast and accessibility.
 
-**Hosting.** Upload the contents of `../src` into `htdocs/` so that `index.html` is at the root. Make sure `assets/avatar.png` is the exact name (Linux servers care about upper/lower case). In InfinityFree, install the free SSL certificate and force HTTPS. Then open the site and confirm that no `http://` requests appear in the DevTools Network tab.
+**Hosting.** Upload the contents of `src/` into `htdocs/` so that `index.html` is at the root. Make sure `assets/avatar.png` is the exact name (Linux servers care about upper/lower case). In InfinityFree, install the free SSL certificate and force HTTPS. Then open the site and confirm that no `http://` requests appear in the DevTools Network tab.
 
 **About the h1.** The intro section uses the page's single `h1` (your name) instead of an `h2`; every other section has its own `h2`. If your automated checks need an `h2` in every section, let me know and I'll adjust it.
 
 ## Output used
 
-All four files were used as the first version in `../src` (index.html, css/style.css, js/i18n.js, js/main.js). The exact prompt and the first output are also saved in `docs/evidence/initial_prompt.md` and `docs/evidence/first_output.md`.
+All four files were used as the first version in `src/` (index.html, css/style.css, js/i18n.js, js/main.js). The exact prompt and the first output are also saved in `docs/evidence/initial_prompt.md` and `docs/evidence/first_output.md`.
 
 ## Problems found
 
@@ -1327,9 +1327,9 @@ All four files were used as the first version in `../src` (index.html, css/style
 
 ## Changes made
 
-- `../src/js/i18n.js`: "Есептеуіш техника және ..." → "Есептеу техникасы және ..." in 3 places (meta.description, intro.major, education.uni.major).
-- `../src/js/i18n.js`, `../src/index.html`: avatar alt → "Сары толстовка киген ...", "в жёлтой толстовке", "in a yellow sweatshirt".
-- `../src/js/i18n.js`, `../src/index.html`: Game Tracker description in kk / ru / en: a website where you can sign up and keep a collection of games imported from Steam or add your own games that are not on Steam.
+- `src/js/i18n.js`: "Есептеуіш техника және ..." → "Есептеу техникасы және ..." in 3 places (meta.description, intro.major, education.uni.major).
+- `src/js/i18n.js`, `src/index.html`: avatar alt → "Сары толстовка киген ...", "в жёлтой толстовке", "in a yellow sweatshirt".
+- `src/js/i18n.js`, `src/index.html`: Game Tracker description in kk / ru / en: a website where you can sign up and keep a collection of games imported from Steam or add your own games that are not on Steam.
 
 ## Verification sources
 
