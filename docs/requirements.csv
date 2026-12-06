@@ -1,1 +1,32 @@
 id,type,parent,text,priority,iteration
+FR-01,FR,,Visitor can switch the site language between Kazakh Russian and English from every main page,high,1
+FR-02,FR,,Home page shows a short introduction with Aruzhan's name and study program at KBTU,high,1
+FR-03,FR,,Education section shows KBTU SITE faculty and the major Computer Systems and Software and the previous school in Almaty,high,1
+FR-04,FR,,Subjects section lists Programming Statistics Databases and Web Development with a short accurate description of each,high,1
+FR-05,FR,,Activities section shows school olympiads in mathematics and programming and the hobbies drawing and dancing,medium,1
+FR-06,FR,,Projects section shows the ML spam classifier group project and the Game Tracker web project with links only when they are safe to publish,medium,2
+FR-07,FR,,Plans section describes future study and career plans,medium,2
+FR-08,FR,,Contact section gives a link to the GitHub profile and a short privacy statement,high,1
+FR-09,FR,,Header navigation lets the visitor jump to every section,high,1
+FR-10,FR,,The selected language is remembered when the visitor reloads the page,low,2
+NFR-01,NFR,,Responsiveness: layout works on screens from 375 px to 1920 px wide without horizontal scrolling,high,1
+NFR-02,NFR,,Usability: a first-time visitor finds the language switcher and any section within 10 seconds,medium,2
+NFR-03,NFR,,Accessibility: every image has alt text; pages use semantic HTML and meaningful titles and correct html lang; neon text has enough contrast on the dark background,high,1
+NFR-04,NFR,,Privacy: the site publishes no phone number home address grades documents or private photos,high,1
+NFR-05,NFR,,Security: the site is served only over HTTPS with no insecure assets and the repository contains no secrets,high,1
+NFR-06,NFR,,Performance: the home page loads in under 3 seconds on a normal mobile connection,medium,2
+NFR-07,NFR,,Maintainability: all translated texts are stored in one file separate from HTML and CSS,medium,1
+US-01,US,FR-01,As a visitor I want to read the site in my own language so that I understand all content,high,1
+AC-01,AC,US-01,"Given any main page, When I click KK RU or EN, Then all visible text changes to that language and html lang changes to kk ru or en",high,1
+US-02,US,FR-03,As a teacher I want to see where Aruzhan studies and studied so that I understand her background,high,1
+AC-02,AC,US-02,"Given the home page, When I open the Education section, Then I see KBTU, SITE, the major Computer Systems and Software and the school in Almaty",high,1
+US-03,US,FR-04,As a teacher I want to see completed subjects so that I can evaluate the learning portfolio,high,1
+AC-03,AC,US-03,"Given the Subjects section, When I read it, Then each of the four subjects has a name and a short description in the selected language",high,1
+US-04,US,FR-06,As a possible employer I want to see projects so that I can judge Aruzhan's skills,medium,2
+AC-04,AC,US-04,"Given the Projects section, When I click a project link, Then it opens a working HTTPS page",medium,2
+US-05,US,FR-08,As a visitor I want to contact Aruzhan professionally so that I can see her work or offer an opportunity,high,1
+AC-05,AC,US-05,"Given the Contact section, When I look for contact options, Then I see a working GitHub link and no phone number or address",high,1
+US-06,US,NFR-01,As a mobile visitor I want the site to fit my phone screen so that I can read it easily,high,1
+AC-06,AC,US-06,"Given a 375 px wide screen, When I open the site and use the menu, Then there is no horizontal scrolling and all language buttons are reachable",high,1
+US-07,US,FR-10,As a returning visitor I want the site to remember my language so that I do not choose it again,low,2
+AC-07,AC,US-07,"Given I selected KK, When I reload the page, Then the page opens in Kazakh",low,2
