@@ -17,16 +17,16 @@
 /* ---------- 1. Design tokens ---------- */
 :root {
   /* Colors (text/background pairs checked for WCAG AA) */
-  --color-bg: #0d0b1e;          /* deep navy/purple */
-  --color-bg-alt: #151233;
-  --color-surface: #1c1840;     /* card background */
-  --color-text: #f3efff;
-  --color-text-muted: #c9c1ec;
-  --color-pink: #ff5fb8;
-  --color-cyan: #3ef0ff;
-  --color-purple: #b48cff;
-  --color-yellow: #ffd23f;      /* matches the avatar's yellow shirt */
-  --color-on-accent: #0d0b1e;   /* dark text on yellow */
+  --color-bg: #120a1f;          /* deep violet-black */
+  --color-bg-alt: #1b1030;
+  --color-surface: #24143d;     /* card background */
+  --color-text: #fff6e8;        /* warm white */
+  --color-text-muted: #d9c7f2;
+  --color-orange: #ff8c1a;      /* neon orange */
+  --color-violet: #c38bff;      /* light neon violet (links, glow) */
+  --color-purple: #8f4dff;      /* deep neon purple (borders) */
+  --color-yellow: #ffd23f;      /* matches the avatar's yellow sweatshirt */
+  --color-on-accent: #120a1f;   /* dark text on yellow / orange */
   --color-grid: rgba(180, 140, 255, 0.06);
 
   /* Fonts */
@@ -110,12 +110,12 @@ p:last-child {
 }
 
 a {
-  color: var(--color-cyan);
+  color: var(--color-violet);
 }
 
 /* Visible keyboard focus everywhere */
 :focus-visible {
-  outline: 3px solid var(--color-cyan);
+  outline: 3px solid var(--color-violet);
   outline-offset: 3px;
 }
 
@@ -167,9 +167,9 @@ a {
   position: sticky;
   top: 0;
   z-index: 100;
-  background: rgba(13, 11, 30, 0.96);
+  background: rgba(18, 10, 31, 0.96);
   border-bottom: var(--border-width) solid var(--color-purple);
-  box-shadow: 0 var(--border-width) 0 var(--color-pink);
+  box-shadow: 0 var(--border-width) 0 var(--color-orange);
 }
 
 .header-bar {
@@ -186,7 +186,7 @@ a {
   font-size: 1rem;
   color: var(--color-yellow);
   text-decoration: none;
-  text-shadow: 2px 2px 0 var(--color-pink);
+  text-shadow: 2px 2px 0 var(--color-orange);
 }
 
 .header-controls {
@@ -235,7 +235,7 @@ a {
   color: var(--color-on-accent);
   background: var(--color-yellow);
   border-color: var(--color-yellow);
-  box-shadow: 3px 3px 0 var(--color-pink);
+  box-shadow: 3px 3px 0 var(--color-orange);
 }
 
 /* Menu button is only used on small screens (see media query below) */
@@ -273,8 +273,8 @@ a {
 }
 
 .nav-link:hover {
-  color: var(--color-cyan);
-  text-shadow: 0 0 6px var(--color-cyan);
+  color: var(--color-violet);
+  text-shadow: 0 0 6px var(--color-violet);
 }
 
 /* Mobile (< 768px): collapsible dropdown menu.
@@ -293,7 +293,7 @@ a {
     max-height: calc(100vh - var(--header-height));
     overflow-y: auto;
     background: var(--color-bg-alt);
-    border-bottom: var(--border-width) solid var(--color-pink);
+    border-bottom: var(--border-width) solid var(--color-orange);
   }
 
   .js .site-nav.is-open {
@@ -324,8 +324,8 @@ a {
   gap: var(--space-3);
   margin-bottom: var(--space-5);
   font-size: clamp(0.875rem, 2vw + 0.5rem, 1.375rem);
-  color: var(--color-cyan);
-  text-shadow: 0 0 8px rgba(62, 240, 255, 0.6);
+  color: var(--color-yellow);
+  text-shadow: 0 0 8px rgba(255, 140, 26, 0.7);
 }
 
 /* Decorative pixel block before every section heading */
@@ -334,7 +334,7 @@ a {
   flex: none;
   width: 0.75em;
   height: 0.75em;
-  background: var(--color-pink);
+  background: var(--color-orange);
   box-shadow: 4px 4px 0 var(--color-purple);
 }
 
@@ -354,8 +354,8 @@ a {
   justify-self: center;
   padding: var(--space-4);
   background: var(--color-surface);
-  border: var(--border-width) solid var(--color-cyan);
-  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--color-pink);
+  border: var(--border-width) solid var(--color-violet);
+  box-shadow: var(--shadow-offset) var(--shadow-offset) 0 var(--color-orange);
 }
 
 .avatar {
@@ -369,8 +369,8 @@ a {
   font-size: clamp(1.25rem, 3vw + 0.75rem, 2.25rem);
   color: var(--color-text);
   text-shadow:
-    0 0 4px var(--color-pink),
-    0 0 12px var(--color-pink),
+    0 0 4px var(--color-orange),
+    0 0 12px var(--color-orange),
     3px 3px 0 var(--color-purple);
   animation: neon-pulse 3s ease-in-out infinite;
 }
@@ -379,7 +379,7 @@ a {
   font-family: var(--font-pixel);
   font-size: 0.75rem;
   line-height: 1.8;
-  color: var(--color-cyan);
+  color: var(--color-violet);
 }
 
 .intro-major {
@@ -420,13 +420,13 @@ a {
 }
 
 /* Rotate neon accent colors between cards */
-.card-grid > :nth-child(4n + 1) { --accent: var(--color-pink); }
-.card-grid > :nth-child(4n + 2) { --accent: var(--color-cyan); }
-.card-grid > :nth-child(4n + 3) { --accent: var(--color-purple); }
-.card-grid > :nth-child(4n + 4) { --accent: var(--color-yellow); }
+.card-grid > :nth-child(4n + 1) { --accent: var(--color-yellow); }
+.card-grid > :nth-child(4n + 2) { --accent: var(--color-orange); }
+.card-grid > :nth-child(4n + 3) { --accent: var(--color-violet); }
+.card-grid > :nth-child(4n + 4) { --accent: var(--color-orange); }
 
 .card {
-  --accent: var(--color-cyan);
+  --accent: var(--color-violet);
   padding: var(--space-5);
   background: var(--color-surface);
   border: var(--border-width) solid var(--accent);
@@ -521,13 +521,13 @@ a {
   text-decoration: none;
   background: var(--color-yellow);
   border: var(--border-width) solid var(--color-yellow);
-  box-shadow: 5px 5px 0 var(--color-pink);
+  box-shadow: 5px 5px 0 var(--color-orange);
   transition: transform 0.1s, box-shadow 0.1s;
 }
 
 .btn:hover {
   transform: translate(-2px, -2px);
-  box-shadow: 7px 7px 0 var(--color-pink);
+  box-shadow: 7px 7px 0 var(--color-orange);
 }
 
 .btn:active {
@@ -552,10 +552,10 @@ a {
 
 @keyframes neon-pulse {
   0%, 100% {
-    text-shadow: 0 0 4px var(--color-pink), 0 0 12px var(--color-pink), 3px 3px 0 var(--color-purple);
+    text-shadow: 0 0 4px var(--color-orange), 0 0 12px var(--color-orange), 3px 3px 0 var(--color-purple);
   }
   50% {
-    text-shadow: 0 0 2px var(--color-pink), 0 0 6px var(--color-pink), 3px 3px 0 var(--color-purple);
+    text-shadow: 0 0 2px var(--color-orange), 0 0 6px var(--color-orange), 3px 3px 0 var(--color-purple);
   }
 }
 
