@@ -27,11 +27,12 @@
   --color-purple: #8f4dff;      /* deep neon purple (borders) */
   --color-yellow: #ffd23f;      /* matches the avatar's yellow sweatshirt */
   --color-on-accent: #120a1f;   /* dark text on yellow / orange */
-  --color-grid: rgba(180, 140, 255, 0.06);
+  --color-grid: rgba(143, 77, 255, 0.08);     /* --color-purple, transparent */
+  --color-divider: rgba(143, 77, 255, 0.45);
 
   /* Fonts */
   --font-pixel: "Press Start 2P", monospace;
-  --font-body: "VT323", monospace;
+  --font-body: "VT323", "Courier New", monospace;
 
   /* Spacing scale */
   --space-1: 0.25rem;
@@ -83,6 +84,12 @@ body {
   font-size: 1.375rem;          /* 22px: VT323 stays readable (min 18px) */
   line-height: 1.35;
   overflow-wrap: break-word;
+}
+
+/* VT323 has no Cyrillic letters: use one consistent fallback font for kk and ru */
+html:lang(kk) body,
+html:lang(ru) body {
+  font-family: "Courier New", monospace;
 }
 
 img {
@@ -259,14 +266,14 @@ a {
   margin: 0 auto;
   padding-block: var(--space-2);
   list-style: none;
-  border-top: 2px dashed rgba(180, 140, 255, 0.35);
+  border-top: 2px dashed var(--color-divider);
 }
 
 .nav-link {
   display: inline-block;
-  padding: var(--space-2);
+  padding: var(--space-3) var(--space-2);
   font-family: var(--font-pixel);
-  font-size: 0.625rem;
+  font-size: 0.75rem;
   line-height: 1.6;
   color: var(--color-text);
   text-decoration: none;

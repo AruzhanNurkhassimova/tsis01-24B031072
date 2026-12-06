@@ -75,6 +75,7 @@
       var lang = button.getAttribute('data-lang');
       applyLanguage(lang);
       saveLang(lang);
+      updateHeaderHeight(); // label length changes the header height
     });
   });
 
@@ -128,6 +129,18 @@
     MOBILE_QUERY.addListener(handleViewportChange); // Older Safari
   }
 
+  /* ---------- Header height for anchor offset ---------- */
+  // The navigation can wrap to two lines, so the sticky header height is measured
+  // instead of hard-coded; CSS values stay as the fallback when JavaScript is off.
+  var header = document.querySelector('.site-header');
+
+  function updateHeaderHeight() {
+    root.style.setProperty('--header-height', header.offsetHeight + 'px');
+  }
+
+  window.addEventListener('resize', updateHeaderHeight);
+
   /* ---------- Start ---------- */
   applyLanguage(readSavedLang() || DEFAULT_LANG);
+  updateHeaderHeight();
 })();
