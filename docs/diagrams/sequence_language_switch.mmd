@@ -1,0 +1,28 @@
+%% Sequence diagram: visitor switches language (FR-01, FR-10, AC-01, AC-07)
+sequenceDiagram
+    actor V as Visitor
+    participant B as Browser (index.html)
+    participant M as main.js
+    participant I as i18n.js (translations)
+    participant S as localStorage
+
+    V->>B: Opens the site
+    B->>M: DOMContentLoaded
+    M->>S: getItem("lang")
+    alt saved language exists
+        S-->>M: "kk" / "ru" / "en"
+    else nothing saved
+        S-->>M: null
+        M->>M: use default "en"
+    end
+    M->>I: get texts for language
+    I-->>M: dictionary
+    M->>B: fill every [data-i18n] element, set html lang, title, meta description
+
+    V->>B: Clicks button data-testid="lang-kk"
+    B->>M: click event
+    M->>I: get texts for "kk"
+    I-->>M: Kazakh dictionary
+    M->>B: replace texts, set html lang="kk", mark active button
+    M->>S: setItem("lang", "kk")
+    B-->>V: Page is shown in Kazakh

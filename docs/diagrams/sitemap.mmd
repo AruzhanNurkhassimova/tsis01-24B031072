@@ -1,0 +1,13 @@
+%% Sitemap: one page (index.html) with anchored sections; language is a state, not a separate page
+flowchart TD
+    HOME["index.html<br/>(KK / RU / EN switcher in header)"]
+    HOME --> INTRO["#intro<br/>avatar, name, short intro"]
+    HOME --> EDU["#education<br/>KBTU SITE, major, school in Almaty"]
+    HOME --> SUB["#subjects<br/>Programming, Statistics,<br/>Databases, Web Development"]
+    HOME --> ACT["#activities<br/>olympiads, drawing, dancing"]
+    HOME --> PROJ["#projects<br/>ML spam classifier, Game Tracker"]
+    HOME --> PLANS["#plans<br/>career in machine learning"]
+    HOME --> CONTACT["#contact<br/>GitHub link"]
+    HOME --> PRIV["#privacy<br/>privacy statement"]
+    PROJ -. external HTTPS link .-> GH["github.com/AruzhanNurkhassimova"]
+    CONTACT -. external HTTPS link .-> GH

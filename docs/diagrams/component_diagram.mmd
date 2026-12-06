@@ -1,0 +1,18 @@
+%% Component diagram: static site structure
+flowchart LR
+    subgraph Hosting["InfinityFree hosting (HTTPS, htdocs/)"]
+        HTML["index.html<br/>semantic sections with<br/>data-section and data-i18n"]
+        CSS["css/style.css<br/>pixel + neon theme,<br/>responsive rules"]
+        I18N["js/i18n.js<br/>translations kk / ru / en"]
+        MAIN["js/main.js<br/>language switcher,<br/>mobile menu"]
+        IMG["assets/avatar.png"]
+    end
+    FONTS["Google Fonts (HTTPS)<br/>Press Start 2P, VT323"]
+    LS[("Browser localStorage<br/>key: lang")]
+
+    HTML --> CSS
+    HTML --> MAIN
+    HTML --> IMG
+    MAIN --> I18N
+    MAIN --> LS
+    CSS --> FONTS
