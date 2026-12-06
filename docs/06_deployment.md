@@ -15,7 +15,7 @@ https://24b031072.kesug.com/
 
 ## Release tag
 
-`v1.0`, commit `[full 40-character SHA from git rev-parse v1.0]`
+`v1.0`. The full 40-character commit SHA (`git rev-parse v1.0`) is given in the submission form.
 
 ## Launch date
 

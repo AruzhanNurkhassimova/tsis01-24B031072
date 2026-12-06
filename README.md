@@ -13,7 +13,7 @@ Vibe-coded personal website of Aruzhan Nurkhassimova in Kazakh, Russian and Engl
 - Website: https://24b031072.kesug.com/
 - Repository: https://github.com/AruzhanNurkhassimova/tsis01-24B031072
 - Release: tag `v1.0`
-- AI coding tool: Claude (claude.ai), model Claude Opus 5.5
+- AI coding tool: Claude (claude.ai), model Claude Opus 5.5 — conversation: https://claude.ai/share/f6c85ef4-9761-49e8-9d12-ad477603b7dc
 
 ## Scope
 
