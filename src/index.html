@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.title">Aruzhan Nurkhassimova — Personal Website</title>
+  <meta name="description" data-i18n="meta.description" data-i18n-attr="content"
+        content="Personal website of Aruzhan Nurkhassimova, a 3rd year Computer Systems and Software student at KBTU (SITE).">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0b1e">
+  <link rel="icon" type="image/png" href="../tsis01-24B031072/src/assets/avatar.png">
+
+  <!-- Google Fonts: "Press Start 2P" (headings, buttons) and "VT323" (body text) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Mark that JavaScript is available before first paint (enables the collapsible mobile menu without a flash) -->
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+
+  <!-- ===== Header: brand, language switcher, mobile menu button, navigation ===== -->
+  <header class="site-header">
+    <div class="container header-bar">
+      <a class="brand" href="#intro">
+        <span aria-hidden="true">AN</span>
+        <span class="visually-hidden" data-i18n="brand.name">Aruzhan Nurkhassimova</span>
+      </a>
+
+      <div class="header-controls">
+        <div class="lang-switcher" role="group" aria-label="Choose language"
+             data-i18n="lang.label" data-i18n-attr="aria-label">
+          <button type="button" class="pixel-btn lang-btn" data-testid="lang-kk" data-lang="kk" aria-pressed="false">KK</button>
+          <button type="button" class="pixel-btn lang-btn" data-testid="lang-ru" data-lang="ru" aria-pressed="false">RU</button>
+          <button type="button" class="pixel-btn lang-btn" data-testid="lang-en" data-lang="en" aria-pressed="true">EN</button>
+        </div>
+
+        <button type="button" class="pixel-btn menu-toggle" data-testid="menu"
+                aria-expanded="false" aria-controls="site-nav">
+          <span class="menu-icon" aria-hidden="true"></span>
+          <span data-i18n="menu">Menu</span>
+        </button>
+      </div>
+    </div>
+
+    <nav id="site-nav" class="site-nav" aria-label="Main navigation"
+         data-i18n="nav.label" data-i18n-attr="aria-label">
+      <ul class="container nav-list">
+        <li><a class="nav-link" href="#intro" data-i18n="nav.intro">About</a></li>
+        <li><a class="nav-link" href="#education" data-i18n="nav.education">Education</a></li>
+        <li><a class="nav-link" href="#subjects" data-i18n="nav.subjects">Subjects</a></li>
+        <li><a class="nav-link" href="#activities" data-i18n="nav.activities">Activities</a></li>
+        <li><a class="nav-link" href="#projects" data-i18n="nav.projects">Projects</a></li>
+        <li><a class="nav-link" href="#plans" data-i18n="nav.plans">Plans</a></li>
+        <li><a class="nav-link" href="#contact" data-i18n="nav.contact">Contact</a></li>
+        <li><a class="nav-link" href="#privacy" data-i18n="nav.privacy">Privacy</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main">
+    <!-- ===== Intro ===== -->
+    <section id="intro" class="section section--intro" data-section="intro">
+      <div class="container intro-grid">
+        <div class="avatar-frame">
+          <img class="avatar" src="../tsis01-24B031072/src/assets/avatar.png" width="361" height="288"
+               alt="Pixel art avatar of Aruzhan in a yellow sweatshirt"
+               data-i18n="intro.avatarAlt" data-i18n-attr="alt">
+        </div>
+        <div class="intro-text">
+          <h1 class="intro-name" data-i18n="intro.name">Aruzhan Nurkhassimova</h1>
+          <p class="intro-role" data-i18n="intro.role">3rd year student at KBTU, SITE</p>
+          <p class="intro-major" data-i18n="intro.major">Major: Computer Systems and Software</p>
+          <!-- The blinking cursor is drawn with CSS (::after), so translation does not remove it -->
+          <p class="intro-hello" data-i18n="intro.hello">Hi! I'm Aruzhan, and this is my small corner of the internet. Welcome!</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education" class="section" data-section="education">
+      <div class="container">
+        <h2 class="section-title" data-i18n="education.title">Education</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="education.uni.title">KBTU</h3>
+            <dl class="info-list">
+              <dt data-i18n="education.uni.schoolLabel">School</dt>
+              <dd data-i18n="education.uni.school">School of Information Technology and Engineering (SITE)</dd>
+              <dt data-i18n="education.uni.majorLabel">Major</dt>
+              <dd data-i18n="education.uni.major">Computer Systems and Software</dd>
+              <dt data-i18n="education.uni.yearLabel">Year</dt>
+              <dd data-i18n="education.uni.year">3rd year</dd>
+            </dl>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="education.school.title">Before university</h3>
+            <p data-i18n="education.school.text">Studied at a school in Almaty.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Subjects ===== -->
+    <section id="subjects" class="section" data-section="subjects">
+      <div class="container">
+        <h2 class="section-title" data-i18n="subjects.title">Subjects</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.programming.title">Programming</h3>
+            <p data-i18n="subjects.programming.text">Writing, testing and debugging code, and solving problems with algorithms and data structures.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.statistics.title">Statistics</h3>
+            <p data-i18n="subjects.statistics.text">Collecting, describing and analyzing data to draw conclusions under uncertainty.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.databases.title">Databases</h3>
+            <p data-i18n="subjects.databases.text">Designing data models and storing, querying and managing data with SQL.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="subjects.web.title">Web Development</h3>
+            <p data-i18n="subjects.web.text">Building web pages and web applications with HTML, CSS and JavaScript.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Activities ===== -->
+    <section id="activities" class="section" data-section="activities">
+      <div class="container">
+        <h2 class="section-title" data-i18n="activities.title">Activities &amp; hobbies</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="activities.olympiads.title">Olympiads</h3>
+            <p data-i18n="activities.olympiads.text">Took part in school olympiads in mathematics and programming.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="activities.drawing.title">Drawing</h3>
+            <p data-i18n="activities.drawing.text">One of my hobbies: I like to draw in my free time.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="activities.dancing.title">Dancing</h3>
+            <p data-i18n="activities.dancing.text">My other hobby is dancing.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects" class="section" data-section="projects">
+      <div class="container">
+        <h2 class="section-title" data-i18n="projects.title">Projects</h2>
+        <ul class="card-grid">
+          <li class="card">
+            <h3 class="card-title" data-i18n="projects.spam.title">Spam email classifier</h3>
+            <ul class="tags">
+              <li class="tag" data-i18n="projects.spam.tagTeam">Team project</li>
+              <li class="tag" data-i18n="projects.spam.tagMl">Machine learning</li>
+            </ul>
+            <p data-i18n="projects.spam.text">A team project for the Introduction to Machine Learning course: classifying emails as spam or not spam with machine learning.</p>
+          </li>
+          <li class="card">
+            <h3 class="card-title" data-i18n="projects.game.title">Game Tracker</h3>
+            <ul class="tags">
+              <li class="tag" data-i18n="projects.game.tagCourse">Course project</li>
+              <li class="tag" data-i18n="projects.game.tagWeb">Web development</li>
+            </ul>
+            <p data-i18n="projects.game.text">A project for the Web Development course: a website where you can sign up and keep a collection of games imported from Steam or add your own games that are not on Steam.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ===== Plans ===== -->
+    <section id="plans" class="section" data-section="plans">
+      <div class="container">
+        <h2 class="section-title" data-i18n="plans.title">Plans</h2>
+        <div class="card panel">
+          <p data-i18n="plans.text">Next levels on my map:</p>
+          <ul class="quest-list">
+            <li data-i18n="plans.study">Continue studying</li>
+            <li data-i18n="plans.career">Build a career in machine learning</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact" class="section" data-section="contact">
+      <div class="container">
+        <h2 class="section-title" data-i18n="contact.title">Contact</h2>
+        <div class="card panel">
+          <p data-i18n="contact.text">You can find my code and projects on GitHub.</p>
+          <a class="btn" href="https://github.com/AruzhanNurkhassimova" target="_blank" rel="noopener">
+            <span data-i18n="contact.button">My GitHub</span>
+            <span class="visually-hidden" data-i18n="contact.newTab"> (opens in a new tab)</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Privacy ===== -->
+    <section id="privacy" class="section" data-section="privacy">
+      <div class="container">
+        <h2 class="section-title" data-i18n="privacy.title">Privacy</h2>
+        <div class="card panel">
+          <p data-i18n="privacy.text">This site collects no personal data and uses no cookies or analytics. It only saves your chosen language in your browser (localStorage).</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p data-i18n="footer.copy">© 2026 Aruzhan Nurkhassimova</p>
+    </div>
+  </footer>
+</body>
+</html>
