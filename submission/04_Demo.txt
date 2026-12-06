@@ -1,4 +1,10 @@
-URL: https://
+URL: https://24b031072.kesug.com/
 Commit: v1.0
-Test credentials: see submission form / not required
+Test credentials: not required
 Known limitations:
+- Free InfinityFree subdomain uses the hosting's system-wide SSL certificate; a custom certificate is not supported
+- InfinityFree anti-bot cookie check redirects clients without cookies (bots, automated tools, Lighthouse with cleared storage) to a hosting check page
+- The avatar is embedded in index.html as a data URI because the hosting blocked the separate image request
+- VT323 font has no Cyrillic letters, so Kazakh and Russian body text uses the Courier New fallback font
+- English text is shown for a moment before a saved Kazakh or Russian language is applied
+- No Content-Security-Policy header, only X-Frame-Options, X-Content-Type-Options and Referrer-Policy

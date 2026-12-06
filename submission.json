@@ -2,7 +2,7 @@
   "student_id": "24B031072",
   "full_name": "Aruzhan Nurkhassimova",
   "group": "Tue, 13 - 16",
-  "site_url": "https://",
+  "site_url": "https://24b031072.kesug.com/",
   "repo_url": "https://github.com/AruzhanNurkhassimova/tsis01-24B031072",
   "release_tag": "v1.0",
   "vibe_platform": "Claude (claude.ai)",
@@ -13,5 +13,12 @@
     "en"
   ],
   "has_auth": false,
-  "known_limitations": []
+  "known_limitations": [
+    "Free InfinityFree subdomain uses the hosting's system-wide SSL certificate; a custom certificate is not supported",
+    "InfinityFree anti-bot cookie check redirects clients without cookies (bots, automated tools, Lighthouse with cleared storage) to a hosting check page",
+    "The avatar is embedded in index.html as a data URI because the hosting blocked the separate image request",
+    "VT323 font has no Cyrillic letters, so Kazakh and Russian body text uses the Courier New fallback font",
+    "English text is shown for a moment before a saved Kazakh or Russian language is applied",
+    "No Content-Security-Policy header, only X-Frame-Options, X-Content-Type-Options and Referrer-Policy"
+  ]
 }

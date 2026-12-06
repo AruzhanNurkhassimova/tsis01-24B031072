@@ -32,7 +32,7 @@ Extra tests without AC: navigation (T-11), deployed site (T-12, T-18, T-19), sec
 
 | ID | Found by | Defect | Cause | Fix | Retest |
 | --- | --- | --- | --- | --- | --- |
-| D-01 | T-18 on the deployed site | Avatar not displayed, only alt text; the image opened by its direct URL | InfinityFree security check blocked the separate image request from the page | Avatar embedded in `index.html` as a data URI (commit [hash]) | T-19 PASS |
+| D-01 | T-18 on the deployed site | Avatar not displayed, only alt text; the image opened by its direct URL | InfinityFree security check blocked the separate image request from the page | Avatar embedded in `index.html` as a data URI (commit "Fix: embed avatar as data URI, hosting blocked image request") | T-19 PASS |
 | D-03 | T-15 Lighthouse | Low Lighthouse scores: missing title, html lang, main landmark, meta description | Lighthouse clears cookies, so InfinityFree's anti-bot system redirected it to its own cookie check page; the audited page was not my site | Rerun with "Clear storage" turned off, after opening the site once in the browser | T-22 PASS |
 | D-02 | Review of first AI output | Wrong Kazakh name of the major, "shirt" in alt text, no Game Tracker description | AI translation and missing information in the prompt | Corrected texts in `js/i18n.js` and `index.html` (see `ai/exchange-02.md`) | T-05, T-07 |
 

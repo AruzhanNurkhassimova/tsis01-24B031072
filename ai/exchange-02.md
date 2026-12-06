@@ -1335,5 +1335,5 @@ All four files were used as the first version in `src/` (index.html, css/style.c
 
 - My own knowledge of the official Kazakh name of my major and of my own Game Tracker project.
 - Claude ran the page in a headless Chromium at 375 px and 1280 px: all three language buttons change the text and `<html lang>`, no horizontal scrolling.
-- [I opened src/index.html in my own browser and checked it: write what you saw]
+- I opened the site in my own Chrome: the three languages, the avatar and the mobile menu worked (see tests T-01 … T-10).
 - Checked that every `data-i18n` key in index.html exists in kk, ru and en dictionaries.

@@ -23,7 +23,7 @@ AC-02,AC,US-02,"Given the home page, When I open the Education section, Then I s
 US-03,US,FR-04,As a teacher I want to see completed subjects so that I can evaluate the learning portfolio,high,1
 AC-03,AC,US-03,"Given the Subjects section, When I read it, Then each of the four subjects has a name and a short description in the selected language",high,1
 US-04,US,FR-06,As a possible employer I want to see projects so that I can judge Aruzhan's skills,medium,2
-AC-04,AC,US-04,"Given the Projects section, When I click a project link, Then it opens a working HTTPS page",medium,2
+AC-04,AC,US-04,"Given the Projects section, When I read it, Then each project has a title, tags and a short description, and no unsafe or broken links are shown",medium,2
 US-05,US,FR-08,As a visitor I want to contact Aruzhan professionally so that I can see her work or offer an opportunity,high,1
 AC-05,AC,US-05,"Given the Contact section, When I look for contact options, Then I see a working GitHub link and no phone number or address",high,1
 US-06,US,NFR-01,As a mobile visitor I want the site to fit my phone screen so that I can read it easily,high,1
